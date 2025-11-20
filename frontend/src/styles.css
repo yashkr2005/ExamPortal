@@ -1,0 +1,76 @@
+body {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question-img {
+  max-width: 800px;
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 8px;
+  background: white;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.nav-btn.selected {
+  background: #cfe8ff;
+}
+
+.controls {
+  margin: 12px 0;
+  display: flex;
+  gap: 8px;
+}
+
+.option-btn {
+  padding: 8px 12px;
+  border: 1px solid #888;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+
+.option-btn.selected {
+  background: #b3e5b3;
+}
+
+/* 🔥 NEW IMPORTANT FIXES */
+.explanation-img {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+  object-fit: contain;
+}
+
+.result-card {
+  width: 100% !important;
+  box-sizing: border-box;
+}
